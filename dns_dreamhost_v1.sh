@@ -5,7 +5,7 @@ Site: DreamHost.com
 Docs: github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_dreamhost_v1
 Options:
  DH_API_V1_TOKEN API Bearer token. Scopes required: dns:read, dns:write
-Issues: github.com/acmesh-official/acme.sh/issues/XXXX
+Issues: github.com/acmesh-official/acme.sh/issues/7460
 Author: Michal Kowalczuk
 '
 
