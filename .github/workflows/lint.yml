@@ -1,0 +1,28 @@
+name: Lint
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  shellcheck:
+    name: shellcheck
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install shellcheck
+        run: sudo apt-get install -y shellcheck
+
+      - name: Run shellcheck on dns_dreamhost_v1.sh
+        run: shellcheck --shell=sh dns_dreamhost_v1.sh
+
+      - name: Run shellcheck on install.sh
+        run: shellcheck --shell=bash install.sh
+
+      - name: Run shellcheck on uninstall.sh
+        run: shellcheck --shell=bash uninstall.sh
