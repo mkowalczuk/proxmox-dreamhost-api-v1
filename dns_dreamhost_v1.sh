@@ -24,8 +24,8 @@ Author: Michal Kowalczuk
 #          Returns {"status":"scheduled|success|failure|died|killed|canceled",...}
 
 DH_API_V1_BASE="https://api.dreamhost.com"
-DH_API_V1_MAX_POLL=30   # maximum poll attempts (~60 s at 2 s each)
-DH_API_V1_POLL_SLEEP=2  # seconds between task status polls
+DH_API_V1_MAX_POLL=60   # maximum poll attempts (~300 s at 5 s each)
+DH_API_V1_POLL_SLEEP=5  # seconds between task status polls
 
 ########################################
 # Public entry points
